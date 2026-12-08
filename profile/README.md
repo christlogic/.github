@@ -1,7 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/christlogic/.github/main/profile/assets/profile-banner-phone.svg">
-    <img src="https://raw.githubusercontent.com/christlogic/.github/main/profile/assets/profile-banner.svg" alt="Christ Logic: Software aligned with the logic of Christ" width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christlogic/.github/refs/heads/main/profile/assets/profile-banner-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/christlogic/.github/refs/heads/main/profile/assets/profile-banner-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christlogic/.github/refs/heads/main/profile/assets/profile-banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/christlogic/.github/refs/heads/main/profile/assets/profile-banner.svg" alt="the Word. ὁ λόγος (ho lógos). John 1:1." width="100%">
   </picture>
 </p>
 

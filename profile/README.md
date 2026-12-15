@@ -8,6 +8,6 @@
 
 <p align="center">We design, build, and maintain software that equips Christians and churches.</p>
 
-<p align="center"><strong>Now building:</strong> an AI-assisted Bible translation editor with live collaboration, shaped by a team working on a Polish translation.</p>
+<p align="center"><strong>Now building:</strong> a Bible translation editor, with a team revising one of the Polish translations of the Bible. We’re also researching where AI could help translators.</p>
 
 <p align="center"><a href="https://christlogic.org">Website</a> · <a href="https://www.linkedin.com/company/christ-logic/">LinkedIn</a> · <a href="mailto:contact@christlogic.org">Contact</a></p>
